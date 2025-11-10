@@ -1,0 +1,14 @@
+<!-- Componente de perfil de usuario -->
+<app-profile 
+    userName="Neo Synth" 
+    avatarUrl="https://randomuser.me/api/portraits/men/75.jpg">
+</app-profile>
+
+<!-- Componente de navegación -->
+<app-navigation-menu [menuItems]="menuItems"></app-navigation-menu>
+
+<!-- Componente de botón de logout -->
+<div class="p-3 mt-4">
+    <app-logout-button (logoutClick)="onLogout()"></app-logout-button>
+</div>
+

@@ -1,0 +1,13 @@
+<ul class="nav flex-column cyber-nav">
+  <li class="nav-item cyber-nav-item" *ngFor="let item of menuItems">
+    <a 
+      class="nav-link cyber-nav-link" 
+      [class.active]="item.isActive"
+      href="#"
+      (click)="onMenuItemClick(item)"
+    >
+      <i class="nav-icon" [ngClass]="item.icon"></i> 
+      {{ item.label }}
+    </a>
+  </li>
+</ul>

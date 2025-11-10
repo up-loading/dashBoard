@@ -1,0 +1,115 @@
+/* You can add global styles to this file, and also import other style files */
+/* Nueva Paleta de Colores: Synthwave Dusk */
+:root {
+    --purpura-profundo: #1C122C; /* Base, Fondo del Sidebar */
+    --magenta-retro: #F569B6; /* Acento, CTA */
+    --azul-electrico: #4DFFFF; /* Texto Principal, Activo */
+    --naranja-atardecer: #FF9A4D; /* Secundario, Datos */
+    --gris-cosmico: #C4C4C4; /* Texto Suave/Secundario */
+}
+
+/* Estilos Generales */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--purpura-profundo);
+    color: var(--gris-cosmico);
+    margin: 0;
+    padding: 0;
+}
+
+/* Sidebar Customizado */
+.sidebar {
+    height: 100vh;
+    background-color: var(--purpura-profundo);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+}
+
+@media (max-width: 991.98px) {
+    .sidebar {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+}
+
+.nav-link {
+    color: var(--gris-cosmico) !important;
+    border-left: 3px solid transparent;
+    margin-bottom: 5px;
+    padding: 12px 16px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--azul-electrico) !important;
+    border-left-color: var(--magenta-retro);
+    background-color: rgba(245, 105, 182, 0.1);
+}
+
+/* Perfil de Usuario */
+.user-profile {
+    text-align: center;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.user-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid var(--naranja-atardecer);
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.user-profile h5 {
+    color: var(--azul-electrico);
+}
+
+/* Botón CTA (Llamada a la Acción) */
+.btn-neon {
+    background-color: var(--magenta-retro);
+    color: white;
+    font-weight: bold;
+    border: none;
+    box-shadow: 0 0 5px rgba(245, 105, 182, 0.5);
+    transition: all 0.3s;
+}
+
+.btn-neon:hover {
+    background-color: var(--naranja-atardecer);
+    box-shadow: 0 0 8px rgba(255, 154, 77, 0.7);
+    color: white;
+}
+
+/* Tarjetas de Contenido */
+.card-electro {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: var(--gris-cosmico);
+    margin-bottom: 20px;
+}
+
+.card-electro .card-title {
+    color: var(--naranja-atardecer);
+}
+
+/* Lista de items */
+.list-group-item {
+    background: none !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+    color: var(--gris-cosmico) !important;
+}
+
+/* Offcanvas para móvil */
+.offcanvas {
+    background-color: var(--purpura-profundo);
+}
+
+.offcanvas-title {
+    color: var(--magenta-retro);
+}

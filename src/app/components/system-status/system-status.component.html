@@ -1,0 +1,12 @@
+<div class="system-status">
+  <div 
+    class="status-indicator" 
+    *ngFor="let item of statusItems"
+  >
+    <span class="status-text">{{ item.label }}</span>
+    <div class="status-value">
+      <span class="status-dot" [ngClass]="getStatusClass(item.status)"></span>
+      <span>{{ item.value }}</span>
+    </div>
+  </div>
+</div>

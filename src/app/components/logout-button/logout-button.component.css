@@ -1,0 +1,10 @@
+.logout-container {
+  padding: 15px;
+}
+
+/* El botón usa la clase .btn-neon que ya está definida globalmente */
+/* Estilos adicionales específicos para el botón de logout */
+.logout-icon {
+  margin-right: 8px;
+  font-size: 1rem;
+}

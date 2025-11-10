@@ -1,0 +1,62 @@
+/* Navegación cyberpunk */
+.cyber-nav {
+  padding: 0 15px;
+  position: relative;
+  z-index: 2;
+}
+
+.cyber-nav-item {
+  margin-bottom: 8px;
+  position: relative;
+}
+
+.cyber-nav-link {
+  display: block;
+  padding: 15px 20px;
+  color: var(--cyber-silver);
+  text-decoration: none;
+  border-left: 3px solid transparent;
+  border-radius: 0 25px 25px 0;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.cyber-nav-link::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(0, 245, 255, 0.2), transparent);
+  transition: width 0.4s ease;
+  z-index: -1;
+}
+
+.cyber-nav-link:hover,
+.cyber-nav-link.active {
+  color: var(--neon-cyan);
+  border-left-color: var(--neon-pink);
+  background: rgba(0, 245, 255, 0.1);
+  text-shadow: 0 0 15px var(--neon-cyan);
+  transform: translateX(10px);
+  box-shadow: 
+    inset 0 0 20px rgba(0, 245, 255, 0.2),
+    0 0 20px rgba(0, 245, 255, 0.3);
+}
+
+.cyber-nav-link:hover::before,
+.cyber-nav-link.active::before {
+  width: 100%;
+}
+
+/* Iconos */
+.nav-icon {
+  margin-right: 12px;
+  font-size: 1.2rem;
+  filter: drop-shadow(0 0 5px currentColor);
+}

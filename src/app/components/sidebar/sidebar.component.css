@@ -1,0 +1,15 @@
+/* Sidebar Synthwave Dusk Styles */
+/* Los estilos principales del sidebar están en el archivo global styles.css */
+/* Este componente usa las clases .sidebar, .user-profile, .nav-link, y .btn-neon */
+
+/* Estilos de navegación movidos a navigation-menu.component.css */
+
+/* Estilos de system-status movidos a system-status.component.css */
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar-cyberpunk {
+    border-right: none;
+    border-bottom: 2px solid var(--neon-cyan);
+  }
+}
